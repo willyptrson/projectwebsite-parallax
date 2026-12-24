@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+VIC+WA+NT+Hand:wght@400..700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap');
+
+:root{
+    --font1: Verdana, Geneva, Tahoma, sans-serif;
+    --font3: "Grenze Gotisch", serif;
+}
+
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    margin: 0 auto;
+    background-color: lightgrey;
+    padding: 0;
+}
+
+#title{
+    font-size: 2vw;
+    font-variant: small-caps;
+    padding: 50px;
+    text-align: center;
+    margin: 0 auto;
+    background-color: black;
+    color: white;
+}
+
+#title a{
+    color: white;
+    font-weight: bolder;
+    text-decoration:none;
+}
+
+#title a:hover{
+    text-decoration: underline;
+}
+
+section{
+    font-family: var(--font3);
+    padding: 100px;
+    line-height: 2em;
+    overflow: hidden;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 2vw;
+}
+
+.normal{
+    background-color: white;
+    color: black;
+}
+.img{
+    background-color: black;
+    color: white;
+}
+
+
+#img1 > p{
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.136);
+}
+
+#img1{
+    color: white;
+    position: relative;
+    clip-path: inset(0);
+}
+
+#img1::before{
+    content:"";
+    position: fixed;
+    inset: 0;
+    z-index:-1;
+    background-image: url(imagens/background001.jpg);
+}
+
+#img2 > p {
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.400);
+}
+
+#img2{
+    color:white;
+    position: relative;
+    clip-path: inset(0);
+}
+
+#img2::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    z-index: -1;
+    background-image: url(imagens/background002.jpg);
+}
+
+footer{
+    text-align: center;
+    padding-top: 5px;
+    margin: 0 auto;
+    background-color: black;
+    color: white;
+    font-size: 0.8em;
+}
